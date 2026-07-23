@@ -1,3 +1,3 @@
 # prajwal-code
-this is my first repository
+this is my first repository.
 Author - prajwal chini
